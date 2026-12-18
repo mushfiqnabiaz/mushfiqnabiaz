@@ -1,20 +1,32 @@
-<h1 align="center">Md. Mushfiqur Rahaman</h1> <h3 align="center">Product Manager, DevOps &amp; Infrastructure</h3> <p align="center"> Building sustainable IoT, SaaS, and infrastructure tooling — and owning the DevOps behind what I ship. </p> <p align="center"> <a href="https://meetmushfiq.com"><img src="https://img.shields.io/badge/Portfolio-meetmushfiq.com-1F4E79?style=flat-square" alt="Portfolio"></a> <a href="https://linkedin.com/in/mushfiqur-r/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:mushfiq.nabiaz@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a> </p>
-About me
+# Md. Mushfiqur Rahaman — Chief of R&D @ Sensometer
 
-I'm a Product Manager who also owns the DevOps and infrastructure side of what I ship — CI/CD pipelines, cloud infrastructure, and production monitoring — rather than handing it off. I lead IoT and SaaS product delivery in production across multiple districts, and I build my own tools when I see a gap worth closing.
+Building enterprise IoT, applied AI, and cloud infrastructure platforms at scale — bridging product strategy, R&D leadership, and hands-on DevOps.
 
-🔭 Currently leading product, DevOps, and infrastructure at Aqualink Bangladesh Limited — IoT and SaaS systems for aquaculture, cold storage, and energy monitoring.
-🛠️ Founder and solo builder of Infradock — a server control panel and infrastructure operations platform, now in public beta.
-🌐 Comfortable down at the network layer too — Layer 2 protocols, load balancing, DNS, and VPN/firewall configuration.
-🌱 Sustainability-minded: my work has cut spoilage, energy use, and water consumption across IoT deployments aligned with the UN SDGs.
-What I'm building — Infradock
+[![Portfolio](https://img.shields.io/badge/Portfolio-meetmushfiq.com-111827?style=flat-square)](https://meetmushfiq.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mushfiqur--r-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mushfiqur-r/)
+[![Sensometer](https://img.shields.io/badge/Sensometer-sensometer.io-166534?style=flat-square)](https://sensometer.io)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6033--4202-A6CE39?style=flat-square&logo=orcid)](https://orcid.org/0009-0004-6033-4202)
+[![Email](https://img.shields.io/badge/Email-mushfiq.nabiaz@gmail.com-EA4335?style=flat-square&logo=gmail)](mailto:mushfiq.nabiaz@gmail.com)
 
-infradock.cloud is a server control panel and infrastructure operations workspace where teams monitor servers, open browser-based SSH, manage files, and control services — all from one place. I designed and built the core platform (SSH terminal access, remote systemctl control, an SFTP file explorer, RBAC, SSL certificate expiry monitoring) and I run its production infrastructure and CI/CD pipeline solo.
+---
 
-Tech I work with
-<p> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"> <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP"> <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" alt="DigitalOcean"> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx"> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus"> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana"> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"> </p>
-Product & delivery
-<p> <img src="https://img.shields.io/badge/Agile%2FScrum-1F4E79?style=flat-square" alt="Agile/Scrum"> <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white" alt="Jira"> <img src="https://img.shields.io/badge/Trello-0052CC?style=flat-square&logo=trello&logoColor=white" alt="Trello"> </p>
-GitHub stats
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=mushfiqnabiaz&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" height="165"> <img src="https://github-readme-streak-stats.herokuapp.com/?user=mushfiqnabiaz&hide_border=true" alt="GitHub streak" height="165"> </p>
-<p align="center"><i>Open to remote Product Manager, DevOps &amp; Infrastructure roles — <a href="mailto:mushfiq.nabiaz@gmail.com">let's talk</a>.</i></p>
+### About Me
+- **Chief of R&D at [Sensometer](https://sensometer.io)** — leading a 20-member cross-functional software, AI, and R&D organization delivering **SensCore** (`senscore.cloud`), **SenseAI**, mobile applications, a **Bangla AI Assistant**, and **automated Measurement & Verification (M&V)** across **72+ live commercial sites** and **101 paying B2B clients** (15%+ average savings, 1M+ kWh saved, ~600t CO₂ avoided).
+- **Hands-on Cloud & DevOps Architect** — designing and operating multi-site IoT telemetry, microservices, CI/CD pipelines, and hardened database infrastructure as deployments scale toward thousands of sites.
+- **Founder & Solo Builder of [Infradock](https://infradock.cloud)** — a server control panel and infrastructure operations workspace (browser-based SSH, remote `systemctl` control, SFTP file explorer, RBAC, and SSL certificate expiry monitoring).
+- **Academic & Executive Background** — B.Sc. (Hons) in CSE (Daffodil Institute of IT), **ACMP 4.0** (IBA, University of Dhaka), and **3 peer-reviewed publications** in ML/computer vision and entrepreneurship.
+
+### Tech & Delivery Stack
+- **Languages & Frameworks:** JavaScript · PHP · Python · Laravel · SQL · Bash
+- **Cloud, DevOps & Infrastructure:** AWS · Cloudflare · GCP · DigitalOcean · Docker · CI/CD · GitHub Actions · Nginx · Prometheus · Grafana · Linux
+- **Databases & IoT Protocols:** PostgreSQL · MongoDB · Time-Series DBs · MQTT · REST APIs · WebSockets
+- **Product & Analytics:** Product Strategy & Roadmapping · Agile/Scrum · Figma · Jira · Trello · Notion · Confluence · Mixpanel · Power BI · Tableau
+
+### Selected Peer-Reviewed Research
+- *Feature extraction with YOLOv7 for mango quality enhancement in Bangladesh* — **ICCCNT 2024** ([DOI: 10.1109/ICCCNT56998.2023.10307083](https://doi.org/10.1109/ICCCNT56998.2023.10307083))
+- *Identifying driving weariness in EEG data using a modified ML algorithm* — **IOEM 2024** ([DOI: 10.46254/BA07.20240235](https://doi.org/10.46254/BA07.20240235))
+- *Empowering Women through Entrepreneurship: Slum-Based Enterprises in Dhaka* — **Global Business Conference 2024** (JGB 18242, ISSN: 2350-7179)
+
+---
+
+Always open to connecting on R&D leadership, IoT & SaaS architecture, DevOps/cloud reliability, and applied AI — reach out at **mushfiq.nabiaz@gmail.com** or visit **[meetmushfiq.com](https://meetmushfiq.com)**.
